@@ -15,6 +15,9 @@ dependencies = [
     "cryptography>=42",
 ]
 
+[project.scripts]
+lunochat = "lunochat.cli:main"
+
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5"]
 
